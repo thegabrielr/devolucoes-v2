@@ -282,7 +282,8 @@ with tab1:
         "Recusado",
         "Fora de rota",
         "Danificado",
-        "Endereço incompleto"
+        "Endereço incompleto",
+        "Desconhecido"
     ]
 
     motivos_rapidos = [
