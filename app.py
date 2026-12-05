@@ -522,7 +522,7 @@ with tab2:
                 data=pdf_bytes,
                 file_name=(
                     f"devolucoes_"
-                    f"{data_relatorio.strftime('%d-%m-%Y')}.pdf"
+                    f"{data_relatorio.strftime('%d-%m')}.pdf"
                 ),
                 mime="application/pdf",
                 type="primary",
