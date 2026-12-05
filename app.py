@@ -101,10 +101,12 @@ def gerar_pdf(itens, entregador, data_relatorio):
     pdf.set_font("Helvetica", "", 10)
 
     pdf.multi_cell(
-        0, 6,
-        texto_pdf(f"Entregador: {entregador}"),
-        align="C"
-    )
+    0, 6,
+    texto_pdf(f"Entregador: {entregador}"),
+    align="C",
+    new_x="LMARGIN",
+    new_y="NEXT"
+)
 
     pdf.cell(
         0, 6,
